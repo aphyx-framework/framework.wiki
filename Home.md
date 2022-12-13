@@ -1,5 +1,8 @@
 # Welcome to the Ryft Framework Wiki
 
+> **Warning**
+> This wiki only concerns the `next` branch of RyFT. Please use that branch moving forward
+
 Ryft Framework is a lightweight and efficient web development framework written in Go. It utilizes popular libraries like GORM for ORM, FX for Dependency Injection, and Fiber for HTTP handling. Our goal is to provide a well-rounded and intuitive framework that allows developers to quickly and easily create robust web applications.
 
 In this Wiki, you can find detailed documentation and guides for using the Ryft Framework. We also include examples and best practices for common tasks and scenarios.
