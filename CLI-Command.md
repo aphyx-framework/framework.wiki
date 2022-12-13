@@ -11,7 +11,7 @@ migrates the database. pass in -fresh for a clean database table, and -seed to r
 ## Command: Maker
 RyFt Provides some convenient file generators for you to use
 
-## Make Controller
+### Make: Controller
 | Key          | Value                                                                                                                    |
 |--------------|--------------------------------------------------------------------------------------------------------------------------|
 | Params       | make controller `<controllerName>` `<handlerName>`                                                                       |
