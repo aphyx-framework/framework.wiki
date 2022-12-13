@@ -1,7 +1,7 @@
-# CLI commands in RyFT Framework, a golang web framework
+# CLI commands in RyFT Framework, a Golang web framework
 
 ## Command: Migrator
-migrate the database. pass in -fresh for a clean database table, and -seed to run seeders
+migrates the database. pass in -fresh for a clean database table, and -seed to run seeders
 | Key          | Value                                                                                         |
 |--------------|-----------------------------------------------------------------------------------------------|
 | Params       | `-fresh` _(optional)_ `-seed` _(optional)_`                                                   |
@@ -9,6 +9,7 @@ migrate the database. pass in -fresh for a clean database table, and -seed to ru
 | Usage        | `go run entrypoint.go migrate -fresh -seed`                                                   |
 
 ## Command: Maker
+RyFt Provides some convenient file generator for you to use
 
 ## Make Controller
 | Key          | Value                                                                                                                    |
